@@ -1,0 +1,17 @@
+{
+      "units": "metric",
+      "resolution-mode": "medium",
+      "resolution": 1,
+      "tools": {},
+      "workpiece": {
+        "automatic": false,
+        "margin": 5,
+        "bounds": {
+          "min": [0, 0, -10],
+          "max": [150.2, 100.2, -2]
+        }
+      },
+      "files": [
+        "pocket_island_recess.nc"
+      ]
+    }

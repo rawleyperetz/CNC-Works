@@ -1,0 +1,38 @@
+%
+O00004 (DRAWING A COUNTER-CLOCKWISE ARC)
+
+(--------------------------------------------------)
+(DRAWING AN ARC)
+(CENTRE: 40, 40)
+(RADIUS: 10 MM)
+(STARTING POINT 40, 30)
+(END POINT 30, 40)
+(--------------------------------------------------)
+
+G21 G17 G90 (MILLIMETRES, XY PLANE, ABSOLUTE POSITIONING)
+
+
+
+G00 X40 Y30 Z10
+
+M03 S1500 (START SPINDLE CLOCKWISE AT 1500 RPM)
+
+G01 Z-4 F50 (DEPTH OF HOLE)
+
+G02 X30 Y40 I0 J10
+
+(NOTE THAT G03 IS ANTICLOCKWISE AND G02 IS CLOCKWISE)
+(I = CENTRE_X - START_X)
+(J = CENTRE_Y - START_Y)
+
+(SYNTAX: )
+(G02/G03 XEND_POINT_X YEND_POINT_Y I(I_VALUE) J(J_VALUE )
+(==================================================)
+(PROGRAM COMPLETION)
+(==================================================)
+
+G00 Z10 (RETRACT TOOL TO SAFE HEIGHT)
+M05 (STOP SPINDLE)
+M30 (END PROGRAM AND RESET)
+
+%
